@@ -295,8 +295,7 @@ pub fn share_fn<F>(f: F) -> F {
     f
 }
 
-/// Gives every closure returning `T` the same type, so that Leptos rendering code is
-/// instantiated once per `T` instead of once per closure.
+/// Gives every closure returning `T` the same type.
 #[doc(hidden)]
 #[cfg(erase_components)]
 pub fn share_fn<'a, T: 'a>(
