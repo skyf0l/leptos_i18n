@@ -316,8 +316,7 @@ macro_rules! __locale_view {
     };
 }
 
-/// The `EitherOf*` has another type for each key, so the rendering code is compiled again for each
-/// key. Erased parts have the same type for all keys and locales.
+/// The erased parts of the view, which have the same type for all keys and locales.
 #[doc(hidden)]
 #[macro_export]
 #[cfg(all(erase_components, not(feature = "dynamic_load")))]
